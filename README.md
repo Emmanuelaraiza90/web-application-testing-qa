@@ -48,3 +48,19 @@ Puedes consultar la matriz completa de ejecuciones, casos de prueba y reportes d
 *QA Automation Engineer | Industrial Engineer*  
 * [LinkedIn](https://linkedin.com/in/emmanuel-araiza-engineer)
 * [GitHub](https://github.com/Emmanuelaraiza90)
+
+---
+
+## 📸 Artefactos Visuales & Evidencia de Pruebas Web
+
+**Diseño Responsivo & Validación de UI/UX:**
+![Pruebas Responsivas y UI](01-ui-responsive-testing.png)
+*Inspección de la interfaz de usuario, validación de formularios y emulación de resoluciones móviles con Chrome DevTools.*
+
+**Técnicas Avanzadas de Cobertura (Tablas de Decisión & Pairwise):**
+![Tabla de Decisión](02-decision-table.png)
+*Mapeo de combinaciones complejas de condiciones de negocio y optimización de casos de prueba.*
+
+**Inspección Técnica & Diagnóstico Web:**
+![DevTools y Detección de Errores](03-crossbrowser-bugs.png)
+*Monitoreo de consola, peticiones de red y detección de fallos visuales y funcionales.*
