@@ -62,5 +62,5 @@ Puedes consultar la matriz completa de ejecuciones, casos de prueba y reportes d
 *Mapeo de combinaciones complejas de condiciones de negocio y optimización de casos de prueba.*
 
 **Inspección Técnica & Diagnóstico Web:**
-![DevTools y Detección de Errores](03-crossbrowser-bugs.png)
+![DevTools y Detección de Errores](03-crossbrowser-bugs.png.png)
 *Monitoreo de consola, peticiones de red y detección de fallos visuales y funcionales.*
